@@ -1,0 +1,7 @@
+IF
+Global("ITEMExists","AR0702",0)
+THEN
+RESPONSE #100
+SetGlobal("ITEMExists","AR0702",1)
+CreateCreature("ITEM",[612.389],5)
+END
