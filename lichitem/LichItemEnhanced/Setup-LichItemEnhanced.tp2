@@ -1,0 +1,562 @@
+BACKUP ~LichItemEnhanced\backup~ 
+AUTHOR ~gaoxiaoquan01@21cn.com~ 
+LANGUAGE ~简体中文~ ~chs~ ~LichItemEnhanced\chs\setup.tra~ 
+
+BEGIN  @001 // 巫妖商人v1.1  
+COPY ~LichItemEnhanced/bam~  ~override~
+COPY ~LichItemEnhanced/spl~  ~override~
+COPY ~LichItemEnhanced\item\melfmet.itm~   ~override\melfmet.itm~
+COPY ~LichItemEnhanced\item\yboo.cre~   ~override\yboo.cre~
+COPY ~LichItemEnhanced\item\zhboo.eff~   ~override\zhboo.eff~
+
+COMPILE ~LichItemEnhanced\item\item.d~
+USING ~~
+
+/////////////////////////item ////////////////////////////
+
+COPY ~LichItemEnhanced\item\ayzm01.itm~ ~override\ayzm01.itm~  //神谕之戒
+  SAY NAME1 @003
+  SAY NAME2 @003
+  SAY UNIDENTIFIED_DESC @004
+  SAY DESC @004
+
+COPY ~LichItemEnhanced\item\ayzm02.itm~ ~override\ayzm02.itm~  //法杖+4 托尔的慈爱
+  SAY NAME1 @005
+  SAY NAME2 @005
+  SAY UNIDENTIFIED_DESC @006
+  SAY DESC @006
+
+COPY ~LichItemEnhanced\item\shw01.itm~ ~override\shw01.itm~   //丛林守护者+5
+  SAY NAME1 @007
+  SAY NAME2 @007
+  SAY UNIDENTIFIED_DESC @008
+  SAY DESC @008
+
+COPY ~LichItemEnhanced\item\mfs01.itm~ ~override\mfs01.itm~   //奥帕拉之魂
+  SAY NAME1 @009
+  SAY NAME2 @009
+  SAY UNIDENTIFIED_DESC @010
+  SAY DESC @010
+
+COPY ~LichItemEnhanced\item\mfs02.itm~ ~override\mfs02.itm~   //锁子甲+3  乐神
+  SAY NAME1 @011
+  SAY NAME2 @011
+  SAY UNIDENTIFIED_DESC @012
+  SAY DESC @012
+
+COPY ~LichItemEnhanced\item\mfs03.itm~ ~override\mfs03.itm~   //长矛+5  邪魂
+  SAY NAME1 @013
+  SAY NAME2 @013
+  SAY UNIDENTIFIED_DESC @014
+  SAY DESC @014
+
+COPY ~LichItemEnhanced\item\mfs04.itm~ ~override\mfs04.itm~   //逃跑专家之戒
+  SAY NAME1 @015
+  SAY NAME2 @015
+  SAY UNIDENTIFIED_DESC @016
+  SAY DESC @016
+
+COPY ~LichItemEnhanced\item\item01.itm~ ~override\item01.itm~   //迅捷标枪
+  SAY NAME1 @017
+  SAY NAME2 @017
+  SAY UNIDENTIFIED_DESC @018
+  SAY DESC @018
+
+COPY ~LichItemEnhanced\item\item02.itm~ ~override\item02.itm~   //战戟+4  雷鸣
+  SAY NAME1 @019
+  SAY NAME2 @019
+  SAY UNIDENTIFIED_DESC @020
+  SAY DESC @020
+
+COPY ~LichItemEnhanced\item\item03.itm~ ~override\item03.itm~   //诸葛连弩+5
+  SAY NAME1 @021
+  SAY NAME2 @021
+  SAY UNIDENTIFIED_DESC @022
+  SAY DESC @022
+
+COPY ~LichItemEnhanced\item\item04.itm~ ~override\item04.itm~   //长弓+6  攻城锥
+  SAY NAME1 @023
+  SAY NAME2 @023
+  SAY UNIDENTIFIED_DESC @024
+  SAY DESC @024
+
+COPY ~LichItemEnhanced\item\item05.itm~ ~override\item05.itm~   //魔封弹+5
+  SAY NAME1 @025
+  SAY NAME2 @025
+  SAY UNIDENTIFIED_DESC @026
+  SAY DESC @026
+
+COPY ~LichItemEnhanced\item\item06.itm~ ~override\item06.itm~   //神偷手套
+  SAY NAME1 @027
+  SAY NAME2 @027
+  SAY UNIDENTIFIED_DESC @028
+  SAY DESC @028
+
+COPY ~LichItemEnhanced\item\item07.itm~ ~override\item07.itm~   //复仇者+5
+  SAY NAME1 @029
+  SAY NAME2 @029
+  SAY UNIDENTIFIED_DESC @030
+  SAY DESC @030
+
+COPY ~LichItemEnhanced\item\item08.itm~ ~override\item08.itm~   //大自然的愤怒+4
+  SAY NAME1 @031
+  SAY NAME2 @031
+  SAY UNIDENTIFIED_DESC @032
+  SAY DESC @032
+
+COPY ~LichItemEnhanced\item\item09.itm~ ~override\item09.itm~   //七蛇刀+3
+  SAY NAME1 @033
+  SAY NAME2 @033
+  SAY UNIDENTIFIED_DESC @034
+  SAY DESC @034
+
+COPY ~LichItemEnhanced\item\item11.itm~ ~override\item11.itm~  //失败的吟游诗人手套
+  SAY NAME1 @035
+  SAY NAME2 @035
+  SAY UNIDENTIFIED_DESC @036
+  SAY DESC @036
+
+COPY ~LichItemEnhanced\item\item12.itm~ ~override\item12.itm~  //虚无之镜+5
+  SAY NAME1 @037
+  SAY NAME2 @037
+  SAY UNIDENTIFIED_DESC @038
+  SAY DESC @038
+
+COPY ~LichItemEnhanced\item\item13.itm~ ~override\item13.itm~  //梅加尔的护身符
+  SAY NAME1 @039
+  SAY NAME2 @039
+  SAY UNIDENTIFIED_DESC @040
+  SAY DESC @040
+
+COPY ~LichItemEnhanced\item\item14.itm~ ~override\item14.itm~  //远古巨剑+4
+  SAY NAME1 @041
+  SAY NAME2 @041
+  SAY UNIDENTIFIED_DESC @042
+  SAY DESC @042
+
+COPY ~LichItemEnhanced\item\item15.itm~ ~override\item15.itm~  //黑暗药剂
+  SAY NAME1 @043
+  SAY NAME2 @043
+  SAY UNIDENTIFIED_DESC @044
+  SAY DESC @044
+
+COPY ~LichItemEnhanced\item\item16.itm~ ~override\item16.itm~  //魔剑·阿鲁卡萨多+6
+  SAY NAME1 @045
+  SAY NAME2 @045
+  SAY UNIDENTIFIED_DESC @046
+  SAY DESC @046
+
+COPY ~LichItemEnhanced\item\item17.itm~ ~override\item17.itm~  //亡者的庆典+4
+  SAY NAME1 @047
+  SAY NAME2 @047
+  SAY UNIDENTIFIED_DESC @048
+  SAY DESC @048
+
+COPY ~LichItemEnhanced\item\item18.itm~ ~override\item18.itm~  //暗夜女王之刃+6
+  SAY NAME1 @049
+  SAY NAME2 @049
+  SAY UNIDENTIFIED_DESC @050
+  SAY DESC @050
+
+
+COPY ~LichItemEnhanced\item\WDPLAT.itm~ ~override\WDPLAT.itm~  //幽冥铠甲 +4: "行尸"
+  SAY NAME1 @051
+  SAY NAME2 @051
+  SAY UNIDENTIFIED_DESC @052
+  SAY DESC @052
+
+COPY ~LichItemEnhanced\item\SODHELM.itm~ ~override\SODHELM.itm~  //亡灵头盔: "龙巫妖之颅"
+  SAY NAME1 @053
+  SAY NAME2 @053
+  SAY UNIDENTIFIED_DESC @054
+  SAY DESC @054
+
+COPY ~LichItemEnhanced\item\CCHALB.itm~ ~override\CCHALB.itm~  //死亡战戟+6: "腐尸"
+  SAY NAME1 @055
+  SAY NAME2 @055
+  SAY UNIDENTIFIED_DESC @056
+  SAY DESC @056
+
+COPY ~LichItemEnhanced\item\TBPLAT.itm~ ~override\TBPLAT.itm~  //托姆的祝福 +3
+  SAY NAME1 @057
+  SAY NAME2 @057
+  SAY UNIDENTIFIED_DESC @058
+  SAY DESC @058
+
+COPY ~LichItemEnhanced\item\RINGAP.itm~ ~override\RINGAP.itm~  //歉意之戒
+  SAY NAME1 @059
+  SAY NAME2 @059
+  SAY UNIDENTIFIED_DESC @060
+  SAY DESC @060
+
+COPY ~LichItemEnhanced\item\helm07.itm~ ~override\helm07.itm~  //博德安之盔（增强型）
+  SAY NAME1 @061
+  SAY NAME2 @061
+  SAY UNIDENTIFIED_DESC @062
+  SAY DESC @062
+
+COPY ~LichItemEnhanced\item\clck05.itm~ ~override\clck05.itm~  //博德安斗篷（增强型）
+  SAY NAME1 @063
+  SAY NAME2 @063
+  SAY UNIDENTIFIED_DESC @064
+  SAY DESC @064
+
+COPY ~LichItemEnhanced\item\wa2plat.itm~ ~override\wa2plat.itm~  //博德安之铠（增强型）
+  SAY NAME1 @065
+  SAY NAME2 @065
+  SAY UNIDENTIFIED_DESC @066
+  SAY DESC @066
+
+COPY ~LichItemEnhanced\item\wa2s1h.itm~ ~override\wa2s1h.itm~  //博德安之剑（增强型）
+  SAY NAME1 @067
+  SAY NAME2 @067
+  SAY UNIDENTIFIED_DESC @068
+  SAY DESC @068
+
+COPY ~LichItemEnhanced\item\wa2shiel.itm~ ~override\wa2shiel.itm~  //博德安之盾+3（增强型）
+  SAY NAME1 @069
+  SAY NAME2 @069
+  SAY UNIDENTIFIED_DESC @070
+  SAY DESC @070
+COPY ~LichItemEnhanced\item\bolt07.itm~ ~override\bolt07.itm~  //闪光十字弓之闪光弹（增强型）
+  SAY NAME1 @071
+  SAY NAME2 @071
+  SAY UNIDENTIFIED_DESC @072
+  SAY DESC @072
+
+COPY ~LichItemEnhanced\item\nparm.itm~ ~override\nparm.itm~  //姚森冒险服（通过专利申请）
+  SAY NAME1 @073
+  SAY NAME2 @073
+  SAY UNIDENTIFIED_DESC @074
+  SAY DESC @074
+
+COPY ~LichItemEnhanced\item\NPMISC1.itm~ ~override\NPMISC1.itm~  //姚森分光镜（增强型）
+  SAY NAME1 @075
+  SAY NAME2 @075
+  SAY UNIDENTIFIED_DESC @076
+  SAY DESC @076
+
+COPY ~LichItemEnhanced\item\NPMISC2.itm~ ~override\NPMISC2.itm~  //姚森技术手套（增强型）
+  SAY NAME1 @077
+  SAY NAME2 @077
+  SAY UNIDENTIFIED_DESC @078
+  SAY DESC @078
+
+COPY ~LichItemEnhanced\item\XBOW12.itm~ ~override\XBOW12.itm~  //闪光十字弓（增强型）
+  SAY NAME1 @079
+  SAY NAME2 @079
+  SAY UNIDENTIFIED_DESC @080
+  SAY DESC @080
+
+COPY ~LichItemEnhanced\item\NPBOW.itm~ ~override\NPBOW.itm~  //阿尔孚琳之弓（增强型）
+  SAY NAME1 @081
+  SAY NAME2 @081
+  SAY UNIDENTIFIED_DESC @082
+  SAY DESC @082
+
+COPY ~LichItemEnhanced\item\NPSW01.itm~ ~override\NPSW01.itm~  //阿尔孚琳之剑（增强型）
+  SAY NAME1 @083
+  SAY NAME2 @083
+  SAY UNIDENTIFIED_DESC @084
+  SAY DESC @084
+
+COPY ~LichItemEnhanced\item\npplat.itm~ ~override\npplat.itm~  //费尔康全身铠甲（增强型）
+  SAY NAME1 @085
+  SAY NAME2 @085
+  SAY UNIDENTIFIED_DESC @086
+  SAY DESC @086
+
+COPY ~LichItemEnhanced\item\NPSW03.itm~ ~override\NPSW03.itm~  //圣之救赎（增强型）
+  SAY NAME1 @087
+  SAY NAME2 @087
+  SAY UNIDENTIFIED_DESC @088
+  SAY DESC @088
+
+COPY ~LichItemEnhanced\item\NPSHLD.itm~ ~override\NPSHLD.itm~  //德尔林家传护盾+2（增强型）
+  SAY NAME1 @089
+  SAY NAME2 @089
+  SAY UNIDENTIFIED_DESC @090
+  SAY DESC @090
+
+COPY ~LichItemEnhanced\item\NPSW06.itm~ ~override\NPSW06.itm~  //混沌之刃（增强型）
+  SAY NAME1 @091
+  SAY NAME2 @091
+  SAY UNIDENTIFIED_DESC @092
+  SAY DESC @092
+
+COPY ~LichItemEnhanced\item\NPSW05.itm~ ~override\NPSW05.itm~  //乱熵之刃（增强型）
+  SAY NAME1 @093
+  SAY NAME2 @093
+  SAY UNIDENTIFIED_DESC @094
+  SAY DESC @094
+
+COPY ~LichItemEnhanced\item\SW2H12.itm~ ~override\SW2H12.itm~  //北地之火（增强型）
+  SAY NAME1 @095
+  SAY NAME2 @095
+  SAY UNIDENTIFIED_DESC @096
+  SAY DESC @096
+
+COPY ~LichItemEnhanced\item\SW1H45.itm~ ~override\SW1H45.itm~  //玛拉卡+2（增强型）
+  SAY NAME1 @097
+  SAY NAME2 @097
+  SAY UNIDENTIFIED_DESC @098
+  SAY DESC @098
+
+COPY ~LichItemEnhanced\item\WAND03.itm~ ~override\WAND03.itm~  //魔法飞弹法杖（增强型）
+  SAY NAME1 @099
+  SAY NAME2 @099
+  SAY UNIDENTIFIED_DESC @100
+  SAY DESC @100
+
+COPY ~LichItemEnhanced\item\WAND06.itm~ ~override\WAND06.itm~  //寒霜法杖（增强型）
+  SAY NAME1 @101
+  SAY NAME2 @101
+  SAY UNIDENTIFIED_DESC @102
+  SAY DESC @102
+
+COPY ~LichItemEnhanced\item\WAND11.itm~ ~override\WAND11.itm~  //天火法杖（增强型）
+  SAY NAME1 @103
+  SAY NAME2 @103
+  SAY UNIDENTIFIED_DESC @104
+  SAY DESC @104
+
+COPY ~LichItemEnhanced\item\WAND14.itm~ ~override\WAND14.itm~  //蛛网袋
+  SAY NAME1 @105
+  SAY NAME2 @105
+  SAY UNIDENTIFIED_DESC @106
+  SAY DESC @106
+
+COPY ~LichItemEnhanced\item\SEND01.itm~ ~override\SEND01.itm~  //仙黛的药剂
+  SAY NAME1 @107
+  SAY NAME2 @107
+  SAY UNIDENTIFIED_DESC @108
+  SAY DESC @108
+
+COPY ~LichItemEnhanced\item\HAMM04.itm~ ~override\HAMM04.itm~  //碎膝战锤+1（增强型）
+  SAY NAME1 @109
+  SAY NAME2 @109
+  SAY UNIDENTIFIED_DESC @110
+  SAY DESC @110
+
+COPY ~LichItemEnhanced\item\A!JMASK.itm~ ~override\A!JMASK.itm~  //肌肉男的面具
+  SAY NAME1 @111
+  SAY NAME2 @111
+  SAY UNIDENTIFIED_DESC @112
+  SAY DESC @112
+
+COPY ~LichItemEnhanced\item\A!ICE1.itm~ ~override\A!ICE1.itm~  //寒冰闪电刀+3
+  SAY NAME1 @113
+  SAY NAME2 @113
+  SAY UNIDENTIFIED_DESC @114
+  SAY DESC @114
+
+COPY ~LichItemEnhanced\item\A!HELM1.itm~ ~override\A!HELM1.itm~  //沙洛佛可的头盔
+  SAY NAME1 @115
+  SAY NAME2 @115
+  SAY UNIDENTIFIED_DESC @116
+  SAY DESC @116
+
+COPY ~LichItemEnhanced\item\A!PLAT1.itm~ ~override\A!PLAT1.itm~  //沙洛佛可的铠甲
+  SAY NAME1 @117
+  SAY NAME2 @117
+  SAY UNIDENTIFIED_DESC @118
+  SAY DESC @118
+
+COPY ~LichItemEnhanced\item\A!SW2H1.itm~ ~override\A!SW2H1.itm~  //沙洛佛可的双手大剑
+  SAY NAME1 @119
+  SAY NAME2 @119
+  SAY UNIDENTIFIED_DESC @120
+  SAY DESC @120
+
+COPY ~LichItemEnhanced\item\WA2ROBE.itm~ ~override\WA2ROBE.itm~  //维克那之袍（增强型）
+  SAY NAME1 @121
+  SAY NAME2 @121
+  SAY UNIDENTIFIED_DESC @122
+  SAY DESC @122
+
+COPY ~LichItemEnhanced\item\MISC84.itm~ ~override\MISC84.itm~  //召唤布布
+  SAY NAME1 @123
+  SAY NAME2 @123
+  SAY UNIDENTIFIED_DESC @124
+  SAY DESC @124
+
+COPY ~LichItemEnhanced\item\edboot.itm~ ~override\edboot.itm~  //艾德温快速靴
+  SAY NAME1 @125
+  SAY NAME2 @125
+  SAY UNIDENTIFIED_DESC @126
+  SAY DESC @126
+
+COPY ~LichItemEnhanced\item\NPSTAF.itm~ ~override\NPSTAF.itm~  //密林之杖（增强型）
+  SAY NAME1 @127
+  SAY NAME2 @127
+  SAY UNIDENTIFIED_DESC @128
+  SAY DESC @128
+
+COPY ~LichItemEnhanced\item\AMULSSPD.ITM~ ~override\AMULSSPD.ITM~ 
+  SAY NAME1 @129
+  SAY NAME2 @129
+  SAY UNIDENTIFIED_DESC @130
+  SAY DESC @130
+
+COPY ~LichItemEnhanced\item\RINGBARD.ITM~ ~override\RINGBARD.ITM~ 
+  SAY NAME1 @131
+  SAY NAME2 @131
+  SAY UNIDENTIFIED_DESC @132
+  SAY DESC @132
+
+COPY ~LichItemEnhanced\item\RINGCLRC.ITM~ ~override\RINGCLRC.ITM~ 
+  SAY NAME1 @133
+  SAY NAME2 @133
+  SAY UNIDENTIFIED_DESC @134
+  SAY DESC @134
+
+COPY ~LichItemEnhanced\item\RINGDRUI.ITM~ ~override\RINGDRUI.ITM~ 
+  SAY NAME1 @135
+  SAY NAME2 @135
+  SAY UNIDENTIFIED_DESC @136
+  SAY DESC @136
+
+COPY ~LichItemEnhanced\item\RINGPAL.ITM~ ~override\RINGPAL.ITM~ 
+  SAY NAME1 @137
+  SAY NAME2 @137
+  SAY UNIDENTIFIED_DESC @138
+  SAY DESC @138
+
+COPY ~LichItemEnhanced\item\RINGRANG.ITM~ ~override\RINGRANG.ITM~ 
+  SAY NAME1 @139
+  SAY NAME2 @139
+  SAY UNIDENTIFIED_DESC @140
+  SAY DESC @140
+
+COPY ~LichItemEnhanced\item\RINGEA.ITM~ ~override\RINGEA.ITM~ 
+  SAY NAME1 @141
+  SAY NAME2 @141
+  SAY UNIDENTIFIED_DESC @142
+  SAY DESC @142
+
+COPY ~LichItemEnhanced\item\RINGGA.ITM~ ~override\RINGGA.ITM~ 
+  SAY NAME1 @143
+  SAY NAME2 @143
+  SAY UNIDENTIFIED_DESC @144
+  SAY DESC @144
+
+COPY ~LichItemEnhanced\item\RINGNA.ITM~ ~override\RINGNA.ITM~ 
+  SAY NAME1 @145
+  SAY NAME2 @145
+  SAY UNIDENTIFIED_DESC @146
+  SAY DESC @146
+
+COPY ~LichItemEnhanced\item\CLCK21.ITM~ ~override\CLCK21.ITM~ 
+  SAY NAME1 @147
+  SAY NAME2 @147
+  SAY UNIDENTIFIED_DESC @148
+  SAY DESC @148
+
+COPY ~LichItemEnhanced\item\CLCK22.ITM~ ~override\CLCK22.ITM~  
+  SAY NAME1 @149
+  SAY NAME2 @149
+  SAY UNIDENTIFIED_DESC @150
+  SAY DESC @150
+
+COPY ~LichItemEnhanced\item\CLCK23.ITM~ ~override\CLCK23.ITM~ 
+  SAY NAME1 @151
+  SAY NAME2 @151
+  SAY UNIDENTIFIED_DESC @152
+  SAY DESC @152
+
+COPY ~LichItemEnhanced\item\BOOTMOVE.ITM~ ~override\BOOTMOVE.ITM~  
+  SAY NAME1 @153
+  SAY NAME2 @153
+  SAY UNIDENTIFIED_DESC @154
+  SAY DESC @154
+
+COPY ~LichItemEnhanced\item\ELEMCLCK.ITM~ ~override\ELEMCLCK.ITM~  
+  SAY NAME1 @155
+  SAY NAME2 @155
+  SAY UNIDENTIFIED_DESC @156
+  SAY DESC @156
+
+COPY ~LichItemEnhanced\item\ELEMPLAT.ITM~ ~override\ELEMPLAT.ITM~ 
+  SAY NAME1 @157
+  SAY NAME2 @157
+  SAY UNIDENTIFIED_DESC @158
+  SAY DESC @158
+
+COPY ~LichItemEnhanced\item\ELEMHELM.ITM~ ~override\ELEMHELM.ITM~ 
+  SAY NAME1 @159
+  SAY NAME2 @159
+  SAY UNIDENTIFIED_DESC @160
+  SAY DESC @160
+
+COPY ~LichItemEnhanced\item\ELEMSHLD.ITM~ ~override\ELEMSHLD.ITM~ 
+  SAY NAME1 @161
+  SAY NAME2 @161
+  SAY UNIDENTIFIED_DESC @162
+  SAY DESC @162
+
+COPY ~LichItemEnhanced\item\BELTFG.ITM~ ~override\BELTFG.ITM~ 
+  SAY NAME1 @163
+  SAY NAME2 @163
+  SAY UNIDENTIFIED_DESC @164
+  SAY DESC @164
+
+COPY ~LichItemEnhanced\item\FWBelt01.ITM~ ~override\FWBelt01.ITM~ 
+  SAY NAME1 @165
+  SAY NAME2 @165
+  SAY UNIDENTIFIED_DESC @166
+  SAY DESC @166
+
+COPY ~LichItemEnhanced\item\FWBelt02.ITM~ ~override\FWBelt02.ITM~ 
+  SAY NAME1 @167
+  SAY NAME2 @167
+  SAY UNIDENTIFIED_DESC @168
+  SAY DESC @168
+
+COPY ~LichItemEnhanced\item\FWAx1H02.ITM~ ~override\FWAx1H02.ITM~ 
+  SAY NAME1 @169
+  SAY NAME2 @169
+  SAY UNIDENTIFIED_DESC @170
+  SAY DESC @170
+
+COPY ~LichItemEnhanced\item\FWChan04.ITM~ ~override\FWChan04.ITM~ 
+  SAY NAME1 @171
+  SAY NAME2 @171
+  SAY UNIDENTIFIED_DESC @172
+  SAY DESC @172
+
+COPY ~LichItemEnhanced\item\FWSw1H10.ITM~ ~override\FWSw1H10.ITM~ 
+  SAY NAME1 @173
+  SAY NAME2 @173
+  SAY UNIDENTIFIED_DESC @174
+  SAY DESC @174
+
+COPY ~LichItemEnhanced\item\FWSw1H11.ITM~ ~override\FWSw1H11.ITM~ 
+  SAY NAME1 @175
+  SAY NAME2 @175
+  SAY UNIDENTIFIED_DESC @176
+  SAY DESC @176
+
+COPY ~LichItemEnhanced\item\FWBoot01.ITM~ ~override\FWBoot01.ITM~ 
+  SAY NAME1 @177
+  SAY NAME2 @177
+  SAY UNIDENTIFIED_DESC @178
+  SAY DESC @178
+
+
+///////////////////////////生物////////////////////////////
+
+COPY ~LichItemEnhanced\item\item.cre~ ~override\item.cre~ 
+  SAY NAME1 @002
+  SAY NAME2 @002
+  SAY UNIDENTIFIED_DESC @002
+  SAY DESC @002
+
+COPY ~LichItemEnhanced\item\item.sto~ ~override\item.sto~ 
+  SAY NAME2 @002
+  SAY DESC @002
+
+EXTEND_BOTTOM ~AR0702.bcs~ ~LichItemEnhanced\item\item_soa.baf~
+
+EXTEND_BOTTOM ~AR4500.bcs~ ~LichItemEnhanced\item\item_tob.baf~
+
+AT_INTERACTIVE_EXIT ~LichItemEnhanced\读我.txt~
